@@ -89,7 +89,7 @@
     "@vscode/vsce": "^4.1.1",
     "axe-core": "^4.10.3",
     "esbuild": "^0.28.2",
-    "pixelmatch": "^7.1.0",
+    "pixelmatch": "^8.0.0",
     "pngjs": "^7.0.0",
     "typescript": "^5.7.2",
     "vitest": "^5.1.1"
